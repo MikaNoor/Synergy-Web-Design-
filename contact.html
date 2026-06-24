@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Synergy Web Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#111827', light: '#fafafa',
+                        accent: '#facc15', softgreen: '#eaf5ec'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light text-dark antialiased flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white border-b-2 border-dark py-4 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="logo.png" alt="Synergy Logo" class="w-12 h-12 object-contain group-hover:scale-105 transition-transform duration-300">
+                <span class="text-2xl font-black text-dark tracking-tight uppercase">Synergy</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="services.html" class="text-sm font-bold text-dark hover:text-gray-600 transition-colors uppercase tracking-wide">Services</a>
+                <a href="process.html" class="text-sm font-bold text-dark hover:text-gray-600 transition-colors uppercase tracking-wide">Our Process</a>
+                <a href="contact.html" class="px-6 py-2.5 text-sm font-bold brutal-button-primary uppercase tracking-wide">Start Project</a>
+            </div>
+            <div class="md:hidden">
+                <a href="index.html" class="text-sm font-bold text-dark uppercase tracking-wide">Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-32 pb-24 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-16">
+            
+            <!-- Contact Info Sidebar -->
+            <div class="lg:w-1/3">
+                <h1 class="text-5xl font-black text-dark mb-6 tracking-tight">Let's talk about your project.</h1>
+                <p class="text-gray-700 font-medium mb-10 leading-relaxed text-lg">
+                    Ready to upgrade your business operations or launch a new website? Fill out the criteria form, or reach out to us directly via phone or email. We typically respond within a few hours.
+                </p>
+
+                <div class="space-y-8">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full border-2 border-dark flex items-center justify-center shrink-0 shadow-[2px_2px_0px_#111827] bg-white">
+                            <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-dark font-black mb-1">Give Us A Call</h3>
+                            <a href="tel:+23058326787" class="text-gray-700 hover:text-dark transition-colors text-lg font-medium">+230 583 267 87</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-full border-2 border-dark flex items-center justify-center shrink-0 shadow-[2px_2px_0px_#111827] bg-white">
+                            <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-dark font-black mb-1">Email Us</h3>
+                            <a href="mailto:synergywebdesign2@gmail.com" class="text-gray-700 hover:text-dark transition-colors break-all text-lg font-medium">synergywebdesign2@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="lg:w-2/3">
+                <div class="brutal-card p-8 md:p-10 relative overflow-hidden bg-white shadow-[8px_8px_0px_#111827]">
+                    <h2 class="text-3xl font-black text-dark mb-8">Request Your Free Prototype</h2>
+                    
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="block text-sm font-bold text-dark">Business Name</label>
+                                <input type="text" class="w-full brutal-input px-4 py-3" placeholder="e.g. Acme Corp">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="block text-sm font-bold text-dark">Contact Person</label>
+                                <input type="text" class="w-full brutal-input px-4 py-3" placeholder="John Doe">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="block text-sm font-bold text-dark">Phone Number</label>
+                                <input type="tel" class="w-full brutal-input px-4 py-3" placeholder="+230 583 267 87">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="block text-sm font-bold text-dark">Service Needed</label>
+                                <select class="w-full brutal-input px-4 py-3 cursor-pointer">
+                                    <option>Website Development</option>
+                                    <option>Custom PC Application</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <label class="block text-sm font-bold text-dark">List Your Key Criteria & Features</label>
+                            <textarea rows="5" class="w-full brutal-input px-4 py-3 resize-none" placeholder="Tell us exactly what you need built..."></textarea>
+                        </div>
+
+                        <button type="button" class="w-full py-4 brutal-button-primary text-lg mt-4 shadow-[4px_4px_0px_#111827]">
+                            SEND REQUEST
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t-2 border-dark py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-3">
+                <img src="logo.png" alt="Synergy Logo" class="w-10 h-10 object-contain">
+                <span class="text-2xl font-black text-dark tracking-tight uppercase">Synergy</span>
+            </div>
+            <div class="flex flex-col items-center md:items-start text-sm font-bold text-dark space-y-2">
+                <a href="tel:+23058326787" class="hover:text-gray-600 transition-colors flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    +230 583 267 87
+                </a>
+                <a href="mailto:synergywebdesign2@gmail.com" class="hover:text-gray-600 transition-colors flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    synergywebdesign2@gmail.com
+                </a>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm font-bold text-dark uppercase">
+                <a href="services.html" class="hover:text-gray-600 transition-colors">Services</a>
+                <a href="process.html" class="hover:text-gray-600 transition-colors">Process</a>
+                <a href="contact.html" class="hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t-2 border-gray-100 text-center text-sm font-semibold text-gray-500">
+            &copy; 2026 Synergy Web Design. All rights reserved.
+        </div>
+    </footer>
+<!-- Success Modal -->
+<div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-overlay opacity-0 pointer-events-none transition-opacity duration-200">
+  <div class="bg-white border-3 border-dark rounded-lg max-w-lg w-full p-8 modal-card scale-90 opacity-0 relative shadow-[8px_8px_0px_#111827]">
+    <button onclick="closeSuccessModal()" class="absolute top-4 right-4 p-2 border-2 border-dark rounded-md bg-white hover:bg-gray-100 font-black transition-colors" aria-label="Close modal">✕</button>
+    <h3 class="text-2xl font-black text-dark mb-4">Request Sent!</h3>
+    <p class="text-gray-700 mb-4">Thank you for your request. We'll get back to you soon.</p>
+    <pre id="brief-content" class="mt-4 text-sm text-gray-800"></pre>
+    <button id="download-btn" class="px-6 py-2.5 text-sm font-bold brutal-button-primary uppercase">Download Brief</button>
+  </div>
+</div>
+<script>
+    // Parse URL parameters and pre-fill form fields
+    function prefillForm() {
+        const params = new URLSearchParams(window.location.search);
+        const service = params.get('service');
+        if (service) {
+            const select = document.querySelector('select');
+            if (select) select.value = service;
+        }
+        // Add more prefill logic as needed
+    }
+
+    // Simple client-side validation
+    function validateForm() {
+        const form = document.querySelector('form');
+        const requiredFields = form.querySelectorAll('input[placeholder], textarea, select');
+        let valid = true;
+        requiredFields.forEach(el => {
+            if (!el.value.trim()) {
+                el.classList.add('border-red-500');
+                valid = false;
+            } else {
+                el.classList.remove('border-red-500');
+            }
+        });
+        return valid;
+    }
+
+    // Show success modal with brief summary
+    function showSuccessModal(summary) {
+        const modal = document.getElementById('success-modal');
+        const card = modal.querySelector('.modal-card');
+        modal.classList.remove('pointer-events-none', 'opacity-0');
+        document.body.classList.add('drawer-open');
+        setTimeout(() => {
+            card.classList.remove('scale-90', 'opacity-0');
+        }, 10);
+        const briefEl = document.getElementById('brief-content');
+        if (briefEl) briefEl.textContent = summary;
+    }
+
+    // Download brief as text file
+    function downloadBrief() {
+        const briefText = document.getElementById('brief-content').textContent;
+        const blob = new Blob([briefText], { type: 'text/plain' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'project_brief.txt';
+        a.click();
+        URL.revokeObjectURL(url);
+    }
+
+    // Close success modal
+    function closeSuccessModal() {
+        const modal = document.getElementById('success-modal');
+        const card = modal.querySelector('.modal-card');
+        card.classList.add('scale-90', 'opacity-0');
+        setTimeout(() => {
+            modal.classList.add('pointer-events-none', 'opacity-0');
+            document.body.classList.remove('drawer-open');
+        }, 200);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        prefillForm();
+        const form = document.querySelector('form');
+        const submitBtn = form.querySelector('button[type="button"]');
+        submitBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (!validateForm()) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            const formData = new FormData(form);
+            let summary = '';
+            for (const [key, value] of formData.entries()) {
+                summary += `${key}: ${value}\n`;
+            }
+            showSuccessModal(summary);
+        });
+        const downloadBtn = document.getElementById('download-btn') || document.getElementById('download-brief');
+        if (downloadBtn) {
+            downloadBtn.addEventListener('click', downloadBrief);
+        }
+    });
+</script>
+</body>
+</html>

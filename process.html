@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Process | Synergy Web Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#111827', light: '#fafafa',
+                        accent: '#facc15', softgreen: '#eaf5ec'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light text-dark antialiased flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white border-b-3 border-dark py-4 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="logo.png" alt="Synergy Logo" class="w-12 h-12 object-contain group-hover:scale-105 transition-transform duration-300">
+                <span class="text-2xl font-black text-dark tracking-tight uppercase">Synergy</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="services.html" class="text-sm font-bold text-dark hover:text-gray-600 transition-colors uppercase tracking-wide nav-link">Services</a>
+                <a href="process.html" class="text-sm font-bold text-dark transition-colors uppercase tracking-wide nav-link nav-link-active">Our Process</a>
+                <a href="contact.html" class="px-6 py-2.5 text-sm font-bold brutal-button-primary uppercase tracking-wide">Start Project</a>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="p-2 border-3 border-dark rounded-md bg-white text-dark hover:bg-gray-50 focus:outline-none shadow-[2px_2px_0px_#111827] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[0px_0px_0px_#111827] transition-all" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" id="hamburger-icon">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 z-40 bg-white border-b-3 border-dark mobile-drawer -translate-y-full flex flex-col pt-32 px-6 pb-8 md:hidden">
+        <div class="flex flex-col gap-6 text-center text-xl font-black uppercase tracking-wide">
+            <a href="index.html" class="py-4 border-3 border-dark rounded-md brutal-button-secondary bg-white text-dark">Home</a>
+            <a href="services.html" class="py-4 border-3 border-dark rounded-md brutal-button-secondary bg-white text-dark">Services</a>
+            <a href="process.html" class="py-4 border-3 border-dark rounded-md brutal-button-secondary bg-yellow-400 text-dark">Our Process</a>
+            <a href="contact.html" class="py-4 brutal-button-primary text-dark">Start Project</a>
+        </div>
+    </div>
+
+    <main class="relative z-10 pt-32 pb-24 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h1 class="text-5xl md:text-6xl font-black text-dark mb-6 tracking-tight">How We Work</h1>
+                <p class="text-xl text-gray-700 max-w-2xl mx-auto font-medium leading-relaxed">
+                    We hate the endless back-and-forth typical of the agency world. Our process is streamlined, transparent, and completely risk-free for our clients.
+                </p>
+            </div>
+
+            <!-- 3 Column Timeline -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="brutal-card bg-white flex flex-col overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Team meeting" class="w-full h-64 object-cover border-b-2 border-dark">
+                    <div class="p-8 flex-grow">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="circle-number shadow-[2px_2px_0px_#111827]">1</div>
+                            <h3 class="text-2xl font-black text-dark">Tell Us Your Criteria</h3>
+                        </div>
+                        <p class="text-gray-700 font-medium leading-relaxed">
+                            It starts with a simple conversation. You tell us exactly what features you need, your business goals, and what problems you're trying to solve. No technical jargon required.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="brutal-card bg-softgreen flex flex-col overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80" alt="Wireframing and testing" class="w-full h-64 object-cover border-b-2 border-dark">
+                    <div class="p-8 flex-grow">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="circle-number shadow-[2px_2px_0px_#111827] bg-yellow-400">2</div>
+                            <h3 class="text-2xl font-black text-dark">Test the Prototype</h3>
+                        </div>
+                        <p class="text-gray-700 font-medium leading-relaxed">
+                            Within days, we deliver a functional, interactive prototype. You can click through the design, test the features, and tell us what you love or want tweaked before the final build.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="brutal-card bg-white flex flex-col overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Website launch analytics" class="w-full h-64 object-cover border-b-2 border-dark">
+                    <div class="p-8 flex-grow">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="circle-number shadow-[2px_2px_0px_#111827] bg-blue-500">3</div>
+                            <h3 class="text-2xl font-black text-dark">Risk-Free Launch</h3>
+                        </div>
+                        <p class="text-gray-700 font-medium leading-relaxed">
+                            We do modifications until it satisfies you and you're ready to pay. This is the most important part: you review the final product first. We only succeed when your business does.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="mt-32 border-t-3 border-dark pt-24">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-black text-dark mb-4 uppercase tracking-tight">What Our Clients Say</h2>
+                    <p class="text-xl text-gray-700 max-w-2xl mx-auto font-medium">Real reviews from businesses who partnered with Synergy to upgrade their systems.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <!-- Testimonial 1 -->
+                    <div class="brutal-card bg-white p-8 md:p-10 flex flex-col justify-between relative">
+                        <div class="absolute -top-6 -left-4 text-6xl text-yellow-400 font-black tracking-tight select-none">“</div>
+                        <div class="mt-4 mb-8">
+                            <p class="text-lg text-gray-800 font-bold leading-relaxed italic">
+                                "The prototype step changed everything for us. Before paying anything, we could actually use the custom invoicing app and see exactly how it would work in our warehouse. The team did three rounds of modifications in days until it was perfect. Synergy is the real deal."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 border-t-2 border-dark pt-6 mt-auto">
+                            <div class="w-12 h-12 bg-green-400 border-2 border-dark rounded-full shrink-0 shadow-[2px_2px_0px_#111827] flex items-center justify-center font-black text-dark">ZM</div>
+                            <div>
+                                <h4 class="font-black text-dark">Zachary Miller</h4>
+                                <p class="text-xs text-gray-500 font-bold uppercase">Operations Director, Zenith Manufacturing</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="brutal-card bg-softgreen p-8 md:p-10 flex flex-col justify-between relative">
+                        <div class="absolute -top-6 -left-4 text-6xl text-green-500 font-black tracking-tight select-none">“</div>
+                        <div class="mt-4 mb-8">
+                            <p class="text-lg text-gray-800 font-bold leading-relaxed italic">
+                                "We had a slow e-commerce storefront losing us thousands in mobile sales. Synergy built a custom-coded web solution that is insanely fast. Our mobile traffic conversion rate went up by 35% in the first month. Best business decision we've made."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4 border-t-2 border-dark pt-6 mt-auto">
+                            <div class="w-12 h-12 bg-yellow-400 border-2 border-dark rounded-full shrink-0 shadow-[2px_2px_0px_#111827] flex items-center justify-center font-black text-dark">SC</div>
+                            <div>
+                                <h4 class="font-black text-dark">Sarah Chen</h4>
+                                <p class="text-xs text-gray-500 font-bold uppercase">Founder, Apex Apparel</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="mt-32 border-t-3 border-dark pt-24">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-black text-dark mb-4 uppercase tracking-tight">Frequently Asked Questions</h2>
+                    <p class="text-xl text-gray-700 max-w-2xl mx-auto font-medium">Clear answers about how we build websites and applications.</p>
+                </div>
+
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <!-- FAQ Item 1 -->
+                    <div class="brutal-card bg-white overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center focus:outline-none select-none">
+                            <span class="text-lg font-black text-dark">How does the risk-free prototype work?</span>
+                            <span class="text-2xl font-black text-dark shrink-0 ml-4 transition-transform duration-200" style="line-height:1">+</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 bg-gray-50 border-t-0 border-dark faq-body">
+                            <div class="p-6 text-gray-700 font-semibold leading-relaxed border-t-2 border-dark bg-gray-50">
+                                Once you share your project criteria via our form, we schedule a brief alignment call. We then develop a functional, clickable prototype at zero upfront cost. You inspect and test the interactive design, suggest edits, and only proceed to a paid project agreement once you are completely satisfied with the blueprint.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="brutal-card bg-white overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center focus:outline-none select-none">
+                            <span class="text-lg font-black text-dark">What technologies do you use?</span>
+                            <span class="text-2xl font-black text-dark shrink-0 ml-4 transition-transform duration-200" style="line-height:1">+</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 bg-gray-50 border-t-0 border-dark faq-body">
+                            <div class="p-6 text-gray-700 font-semibold leading-relaxed border-t-2 border-dark bg-gray-50">
+                                We code everything natively without using limiting drag-and-drop website builders. For web, we use HTML5, CSS3, Tailwind CSS, Javascript, and lightweight static-site generation. For PC Applications, we engineer native, high-performance C#/.NET or Python local dashboards paired with high-performance SQLite databases.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="brutal-card bg-white overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center focus:outline-none select-none">
+                            <span class="text-lg font-black text-dark">Do we get training and support post-launch?</span>
+                            <span class="text-2xl font-black text-dark shrink-0 ml-4 transition-transform duration-200" style="line-height:1">+</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 bg-gray-50 border-t-0 border-dark faq-body">
+                            <div class="p-6 text-gray-700 font-semibold leading-relaxed border-t-2 border-dark bg-gray-50">
+                                Absolutely. We conduct a live walkthrough session with your team to demonstrate dashboard usage, inventory sync, and invoice settings. We also provide 30 days of complimentary technical support post-launch to address any edge cases or questions.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="brutal-card bg-white overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex justify-between items-center focus:outline-none select-none">
+                            <span class="text-lg font-black text-dark">Are there any hidden monthly fees?</span>
+                            <span class="text-2xl font-black text-dark shrink-0 ml-4 transition-transform duration-200" style="line-height:1">+</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 bg-gray-50 border-t-0 border-dark faq-body">
+                            <div class="p-6 text-gray-700 font-semibold leading-relaxed border-t-2 border-dark bg-gray-50">
+                                No. Unlike typical SaaS tools or agency plans that lock you into monthly subscriptions, we build your software asset as a one-time service fee. You fully own the compiled code. The only ongoing costs are standard third-party utility costs (e.g. domain renewal or basic hosting), which we set up directly under your own accounts.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t-2 border-dark py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+            <div class="flex items-center justify-center md:justify-start gap-3">
+                <img src="logo.png" alt="Synergy Logo" class="w-10 h-10 object-contain">
+                <span class="text-2xl font-black text-dark tracking-tight uppercase">Synergy</span>
+            </div>
+            <div class="flex flex-col items-center md:items-start text-sm font-bold text-dark space-y-2">
+                <a href="tel:+23058326787" class="hover:text-gray-600 transition-colors flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    +230 583 267 87
+                </a>
+                <a href="mailto:synergywebdesign2@gmail.com" class="hover:text-gray-600 transition-colors flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    synergywebdesign2@gmail.com
+                </a>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-6 text-sm font-bold text-dark uppercase">
+                <a href="services.html" class="hover:text-gray-600 transition-colors">Services</a>
+                <a href="process.html" class="hover:text-gray-600 transition-colors">Process</a>
+                <a href="contact.html" class="hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t-2 border-gray-100 text-center text-sm font-semibold text-gray-500">
+            &copy; 2026 Synergy Web Design. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile menu drawer toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileDrawer.classList.contains('-translate-y-full');
+            if (isOpen) {
+                mobileDrawer.classList.add('-translate-y-full');
+                hamburgerIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M4 6h16M4 12h16M4 18h16"></path>`;
+                document.body.classList.remove('drawer-open');
+            } else {
+                mobileDrawer.classList.remove('-translate-y-full');
+                hamburgerIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M6 18L18 6M6 6l12 12"></path>`;
+                document.body.classList.add('drawer-open');
+            }
+        });
+
+        // FAQ Toggle Logic
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('span:last-child');
+            const isActive = button.parentElement.classList.contains('active');
+
+            // Close all other FAQs
+            const activeItems = document.querySelectorAll('.brutal-card.active');
+            activeItems.forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.faq-body').style.maxHeight = null;
+                item.querySelector('button span:last-child').innerText = '+';
+                item.querySelector('button span:last-child').style.transform = 'rotate(0deg)';
+            });
+
+            if (!isActive) {
+                button.parentElement.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.innerText = '✕';
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+    </script>
+</body>
+</html>

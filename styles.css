@@ -1,0 +1,197 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #fafafa;
+    color: #111827;
+}
+
+/* Light, clean, high-contrast brutalist card theme */
+.brutal-card {
+    background-color: #ffffff;
+    border: 3px solid #111827;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px #111827;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brutal-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0px #111827;
+}
+
+.brutal-card:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #111827;
+}
+
+.brutal-img {
+    border: 3px solid #111827;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px #111827;
+}
+
+.brutal-button-primary {
+    background-color: #facc15; /* Bright yellow accent */
+    color: #111827;
+    border: 3px solid #111827;
+    border-radius: 6px;
+    font-weight: 800;
+    transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 4px 4px 0px #111827;
+}
+
+.brutal-button-primary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #111827;
+    background-color: #fde047;
+}
+
+.brutal-button-primary:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #111827;
+}
+
+.brutal-button-secondary {
+    background-color: #ffffff;
+    color: #111827;
+    border: 3px solid #111827;
+    border-radius: 6px;
+    font-weight: 800;
+    transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 4px 4px 0px #111827;
+}
+
+.brutal-button-secondary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #111827;
+    background-color: #f3f4f6;
+}
+
+.brutal-button-secondary:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #111827;
+}
+
+.brutal-input {
+    background-color: #ffffff;
+    border: 3px solid #111827;
+    border-radius: 6px;
+    color: #111827;
+    font-weight: 600;
+    transition: all 0.15s ease-in-out;
+}
+
+.brutal-input:focus {
+    border-color: #22c55e; /* Green focus border */
+    outline: none;
+    box-shadow: 3px 3px 0px #111827;
+}
+
+.soft-bg-green {
+    background-color: #eaf5ec; 
+}
+
+.soft-bg-yellow {
+    background-color: #fefce8;
+}
+
+.circle-number {
+    background-color: #22c55e;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 950;
+    font-size: 1.35rem;
+    border: 3px solid #111827;
+}
+
+/* Custom transitions and components */
+.drawer-open {
+    overflow: hidden !important;
+}
+
+.mobile-drawer {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-overlay {
+    background-color: rgba(17, 24, 39, 0.6);
+    backdrop-filter: blur(6px);
+    transition: opacity 0.25s ease-out;
+}
+
+.modal-card {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease-out;
+}
+
+/* Dynamic Underlines/Navbar styles */
+.nav-link {
+    position: relative;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 3px;
+    bottom: -6px;
+    left: 0;
+    background-color: #111827;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+.nav-link:hover::after, .nav-link-active::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* Slider and switches customization */
+input[type="range"]::-webkit-slider-runnable-track {
+    background: #e5e7eb;
+    border: 3px solid #111827;
+    height: 14px;
+    border-radius: 6px;
+}
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background: #facc15;
+    border: 3px solid #111827;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    margin-top: -8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0px #111827;
+    transition: transform 0.1s ease;
+}
+input[type="range"]::-webkit-slider-thumb:active {
+    transform: scale(1.1);
+}
+
+/* Custom Scrollbar for Neo-Brutalist look */
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #fafafa;
+    border-left: 3px solid #111827;
+}
+::-webkit-scrollbar-thumb {
+    background: #facc15;
+    border: 3px solid #111827;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #eab308;
+}
+
